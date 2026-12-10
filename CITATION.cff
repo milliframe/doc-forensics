@@ -1,0 +1,10 @@
+cff-version: "1.2.0"
+message: "If you use this software, please cite it as below."
+type: software
+title: doc-forensics
+authors:
+- name: Milliframe
+license: Apache-2.0
+url: "https://milliframe.com/models/doc-forensics?ref=gh_doc-forensics"
+repository-code: "https://github.com/milliframe/doc-forensics"
+version: "2026.12.0"
